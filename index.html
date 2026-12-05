@@ -5,10 +5,6 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <!-- =========================================================
-       PRIMARY META
-       ========================================================= -->
-
   <title>
     CoRE: Weakly Supervised Coarse-to-Fine Risk Evidence Learning in Driving Videos
   </title>
@@ -36,20 +32,10 @@
   <meta name="robots" content="index, follow">
   <meta name="language" content="English">
 
-
-  <!-- =========================================================
-       CANONICAL
-       ========================================================= -->
-
   <link
     rel="canonical"
     href="https://kaiser-75.github.io/core/"
   >
-
-
-  <!-- =========================================================
-       OPEN GRAPH
-       ========================================================= -->
 
   <meta property="og:type" content="article">
 
@@ -75,11 +61,11 @@
 
   <meta
     property="og:image"
-    content="https://kaiser-75.github.io/core/static/images/social_preview.png"
+    content="https://kaiser-75.github.io/core/static/images/teaser.png"
   >
 
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
+  <meta property="og:image:width" content="1368">
+  <meta property="og:image:height" content="887">
 
   <meta
     property="og:image:alt"
@@ -87,7 +73,7 @@
   >
 
   <meta property="article:author" content="Kaiser Hamid">
-  <meta property="article:author" content="Can Cui <a href="">
+  <meta property="article:author" content="Can Cui">
   <meta property="article:author" content="Nade Liang">
   <meta property="article:section" content="Computer Vision">
 
@@ -106,11 +92,6 @@
     content="Risk Perception"
   >
 
-
-  <!-- =========================================================
-       TWITTER / X
-       ========================================================= -->
-
   <meta name="twitter:card" content="summary_large_image">
 
   <meta
@@ -125,18 +106,13 @@
 
   <meta
     name="twitter:image"
-    content="https://kaiser-75.github.io/core/static/images/social_preview.png"
+    content="https://kaiser-75.github.io/core/static/images/teaser.png"
   >
 
   <meta
     name="twitter:image:alt"
     content="CoRE project preview"
   >
-
-
-  <!-- =========================================================
-       ACADEMIC META
-       ========================================================= -->
 
   <meta
     name="citation_title"
@@ -157,11 +133,6 @@
     content="https://arxiv.org/pdf/2608.25344"
   >
 
-
-  <!-- =========================================================
-       THEME / FAVICON
-       ========================================================= -->
-
   <meta name="theme-color" content="#2563eb">
   <meta name="msapplication-TileColor" content="#2563eb">
   <meta name="apple-mobile-web-app-capable" content="yes">
@@ -177,11 +148,6 @@
     href="static/images/favicon.ico"
   >
 
-
-  <!-- =========================================================
-       PRECONNECT
-       ========================================================= -->
-
   <link rel="preconnect" href="https://fonts.googleapis.com">
 
   <link
@@ -189,11 +155,6 @@
     href="https://fonts.gstatic.com"
     crossorigin
   >
-
-
-  <!-- =========================================================
-       CSS
-       ========================================================= -->
 
   <link
     rel="stylesheet"
@@ -219,30 +180,15 @@
     >
   </noscript>
 
-
-  <!-- =========================================================
-       FONT
-       ========================================================= -->
-
   <link
     href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
     rel="stylesheet"
   >
 
-
-  <!-- =========================================================
-       JS
-       ========================================================= -->
-
   <script
     defer
     src="static/js/fontawesome.all.min.js">
   </script>
-
-
-  <!-- =========================================================
-       STRUCTURED DATA
-       ========================================================= -->
 
   <script type="application/ld+json">
   {
@@ -290,7 +236,7 @@
       "https://kaiser-75.github.io/core/",
 
     "image":
-      "https://kaiser-75.github.io/core/static/images/social_preview.png",
+      "https://kaiser-75.github.io/core/static/images/teaser.png",
 
     "keywords": [
       "weakly supervised learning",
@@ -305,11 +251,6 @@
     "isAccessibleForFree": true
   }
   </script>
-
-
-  <!-- =========================================================
-       PAGE-SPECIFIC STYLE
-       ========================================================= -->
 
   <style>
 
@@ -330,10 +271,6 @@
     .paper-figure-block {
       margin-top: 1.8rem;
     }
-
-    /* ---------------------------------------------------------
-       Generic figure layouts
-       --------------------------------------------------------- */
 
     .figure-grid {
       display: grid;
@@ -364,8 +301,6 @@
       object-fit: contain;
     }
 
-    /* Architecture = 2 x 2 */
-
     .architecture-grid {
       grid-template-columns: repeat(2, minmax(0, 1fr));
     }
@@ -376,23 +311,17 @@
       margin-right: auto;
     }
 
-    /* RISEE = 2 vertical */
-
     .risee-wrap {
       max-width: 900px;
       margin-left: auto;
       margin-right: auto;
     }
 
-    /* DoTA = 3 vertical */
-
     .dota-wrap {
       max-width: 920px;
       margin-left: auto;
       margin-right: auto;
     }
-
-    /* UCF = 2 x 2 */
 
     .ucf-grid {
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -413,20 +342,16 @@
       color: #4a4a4a;
     }
 
-
-    /* ---------------------------------------------------------
-       Result cards
-       --------------------------------------------------------- */
+    .demo-video {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
 
     .results-number {
       font-weight: 800;
       letter-spacing: -0.03em;
     }
-
-
-    /* ---------------------------------------------------------
-       Entity table
-       --------------------------------------------------------- */
 
     .entity-table-wrap {
       max-width: 920px;
@@ -473,11 +398,6 @@
       line-height: 1.4;
     }
 
-
-    /* ---------------------------------------------------------
-       BibTeX
-       --------------------------------------------------------- */
-
     .bibtex-header {
       display: flex;
       align-items: center;
@@ -498,11 +418,6 @@
     .copy-bibtex-btn:hover {
       background: #4a4a4a;
     }
-
-
-    /* ---------------------------------------------------------
-       Responsive
-       --------------------------------------------------------- */
 
     @media screen and (max-width: 768px) {
 
@@ -530,13 +445,7 @@
 
 </head>
 
-
 <body>
-
-
-  <!-- =========================================================
-       SCROLL TO TOP
-       ========================================================= -->
 
   <button
     class="scroll-to-top"
@@ -548,13 +457,7 @@
 
   </button>
 
-
   <main id="main-content">
-
-
-    <!-- =======================================================
-         HERO
-         ======================================================= -->
 
     <section class="hero">
 
@@ -566,16 +469,12 @@
 
             <div class="column has-text-centered">
 
-
               <h1 class="title is-1 publication-title">
 
                 CoRE: Weakly Supervised Coarse-to-Fine
                 Risk Evidence Learning in Driving Videos
 
               </h1>
-
-
-              <!-- Authors -->
 
               <div class="is-size-5 publication-authors">
 
@@ -593,9 +492,6 @@
 
               </div>
 
-
-              <!-- Affiliations -->
-
               <div class="is-size-5 publication-authors">
 
                 <span class="author-block">
@@ -610,22 +506,14 @@
 
               </div>
 
-
-              <!-- =================================================
-                   TOP RESOURCE BUTTONS
-                   ================================================= -->
-
               <div class="column has-text-centered">
 
                 <div class="publication-links">
 
-
-                  <!-- arXiv -->
-
                   <span class="link-block">
 
                     <a
-                      href="https://arxiv.org/abs/2608.25344v1"
+                      href="https://arxiv.org/abs/2608.25344"
                       target="_blank"
                       rel="noopener noreferrer"
                       class="external-link button is-normal is-rounded is-dark">
@@ -639,9 +527,6 @@
                     </a>
 
                   </span>
-
-
-                  <!-- Code -->
 
                   <span class="link-block">
 
@@ -661,11 +546,23 @@
 
                   </span>
 
+                  <span class="link-block">
+                    <a href="#videos" class="external-link button is-normal is-rounded is-dark">
+                      <span class="icon"><i class="fas fa-film" aria-hidden="true"></i></span>
+                      <span>Videos</span>
+                    </a>
+                  </span>
+
+                  <span class="link-block">
+                    <a href="https://arxiv.org/html/2608.25344v2#A1" class="external-link button is-normal is-rounded is-dark">
+                      <span class="icon"><i class="fas fa-file-alt" aria-hidden="true"></i></span>
+                      <span>Supplement</span>
+                    </a>
+                  </span>
 
                 </div>
 
               </div>
-
 
             </div>
 
@@ -677,18 +574,11 @@
 
     </section>
 
-
-
-    <!-- =======================================================
-         TEASER
-         ======================================================= -->
-
     <section class="hero teaser">
 
       <div class="container is-max-desktop">
 
         <div class="hero-body">
-
 
           <img
             src="static/images/teaser.png"
@@ -697,16 +587,13 @@
             loading="eager"
           >
 
-
           <h2 class="subtitle has-text-centered">
 
-            CoRE turns coarse video supervision into
-            <strong>WHEN</strong> and <strong>WHICH</strong>:
-            when prediction-relevant evidence emerges and which
-            scene entities support the prediction.
+            CoRE learns <strong>when</strong> evidence for a risk prediction
+            emerges and <strong>which</strong> scene entities support it,
+            using only clip-level supervision.
 
           </h2>
-
 
         </div>
 
@@ -714,11 +601,65 @@
 
     </section>
 
-
-
-    <!-- =======================================================
-         KEY IDEA
-         ======================================================= -->
+    <section class="section" id="videos" aria-labelledby="videos-title">
+      <div class="container is-max-desktop">
+        <h2 class="title is-3 has-text-centered" id="videos-title">Video Examples</h2>
+        <div class="content has-text-justified section-copy">
+          <p>
+            The three RISEE clips compare the expert-consensus risk interval (GT)
+            with the intervals selected by CoRE and Attention MIL. The red line
+            marks the current frame. The UCF-Crime clip pairs surveillance footage
+            with a frame-level anomaly score.
+          </p>
+        </div>
+        <div class="columns is-multiline paper-figure-block">
+          <div class="column is-half">
+            <figure>
+              <video class="demo-video" controls playsinline preload="metadata" width="960" height="720"
+                aria-label="RISEE clip of a truck passing on the left"
+                src="static/videos/representative_video_demo_1%28success%20case%29.mp4"></video>
+              <figcaption class="figure-caption">
+                <strong>RISEE, truck passing.</strong> CoRE selects nearly the same
+                interval as the experts. Attention MIL selects an earlier stretch of road.
+              </figcaption>
+            </figure>
+          </div>
+          <div class="column is-half">
+            <figure>
+              <video class="demo-video" controls playsinline preload="metadata" width="960" height="720"
+                aria-label="RISEE clip with the CoRE interval inside the expert interval"
+                src="static/videos/representative_video_demo_2%28Success%20case%29.mp4"></video>
+              <figcaption class="figure-caption">
+                <strong>RISEE, shorter prediction.</strong> CoRE selects a window
+                within the expert interval. Attention MIL extends beyond its end.
+              </figcaption>
+            </figure>
+          </div>
+          <div class="column is-half">
+            <figure>
+              <video class="demo-video" controls playsinline preload="metadata" width="960" height="720"
+                aria-label="RISEE clip where CoRE identifies the risk late"
+                src="static/videos/representative_video_demo_3%28Failure%20case%29.mp4"></video>
+              <figcaption class="figure-caption">
+                <strong>RISEE, late prediction.</strong> CoRE’s interval begins
+                near the end of the expert interval, so the two overlap only briefly.
+              </figcaption>
+            </figure>
+          </div>
+          <div class="column is-half">
+            <figure>
+              <video class="demo-video" controls playsinline preload="metadata" width="1280" height="980"
+                aria-label="UCF-Crime Robbery102 surveillance video with an anomaly score"
+                src="static/videos/Robbery102_x264_ucf.mp4"></video>
+              <figcaption class="figure-caption">
+                <strong>UCF-Crime, Robbery102.</strong> The blue anomaly score peaks
+                around 10 seconds, inside the shaded event interval.
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
 
     <section class="section hero is-light">
 
@@ -728,11 +669,9 @@
 
           <div class="column is-four-fifths">
 
-
             <h2 class="title is-3">
               Key Idea
             </h2>
-
 
             <div class="content">
 
@@ -748,7 +687,6 @@
 
               </p>
 
-
               <p>
 
                 CoRE converts these measured prediction effects into
@@ -760,7 +698,6 @@
 
             </div>
 
-
           </div>
 
         </div>
@@ -768,12 +705,6 @@
       </div>
 
     </section>
-
-
-
-    <!-- =======================================================
-         ABSTRACT
-         ======================================================= -->
 
     <section class="section">
 
@@ -783,14 +714,11 @@
 
           <div class="column is-four-fifths">
 
-
             <h2 class="title is-3">
               Abstract
             </h2>
 
-
             <div class="content has-text-justified">
-
 
               <p>
 
@@ -807,7 +735,6 @@
 
               </p>
 
-
               <p>
 
                 CoRE first trains a video-level predictor and then
@@ -821,25 +748,18 @@
 
               </p>
 
-
               <p>
 
-                We evaluate this learning principle across three
-                complementary settings: RISEE tests perceived-risk
-                support from subjective clip-level judgments without
-                temporal or entity-level risk annotations; DoTA
-                provides independent temporal event annotations for
-                evaluating weakly supervised traffic-anomaly
-                localization; and UCF-Crime tests whether the same
-                coarse-to-fine mechanism extends to a standard
-                non-driving anomaly-detection benchmark. Across these
-                settings, CoRE learns informative fine-grained support
-                from coarse supervision, with strong temporal
-                localization on DoTA and competitive performance on
-                UCF-Crime.
+                We evaluate CoRE on three tasks. RISEE tests whether
+                clip-level perceived-risk ratings supervise temporal and entity
+                support. On DoTA, independent event annotations let us compare
+                predicted intervals with traffic anomalies. UCF-Crime tests
+                whether the same method transfers to surveillance video.
+                The supplement evaluates temporal predictions against expert
+                intervals on RISEE and object localization against important-object
+                annotations on DRAMA.
 
               </p>
-
 
             </div>
 
@@ -851,25 +771,15 @@
 
     </section>
 
-
-
-    <!-- =======================================================
-         ARCHITECTURE
-         Browser composition: 2 x 2
-         ======================================================= -->
-
     <section class="section hero is-light">
 
       <div class="container">
-
 
         <h2 class="title is-3 has-text-centered">
           How CoRE Works
         </h2>
 
-
         <div class="content has-text-justified section-copy">
-
 
           <p>
 
@@ -880,7 +790,6 @@
             interventions over temporal regions and entity candidates.
 
           </p>
-
 
           <p>
 
@@ -893,14 +802,11 @@
 
           </p>
 
-
         </div>
-
 
         <div class="paper-figure-block architecture-wrap">
 
           <div class="figure-grid architecture-grid">
-
 
             <div class="figure-panel">
 
@@ -912,7 +818,6 @@
 
             </div>
 
-
             <div class="figure-panel">
 
               <img
@@ -922,7 +827,6 @@
               >
 
             </div>
-
 
             <div class="figure-panel">
 
@@ -934,7 +838,6 @@
 
             </div>
 
-
             <div class="figure-panel">
 
               <img
@@ -945,11 +848,9 @@
 
             </div>
 
-
           </div>
 
         </div>
-
 
         <p class="figure-caption">
 
@@ -961,31 +862,19 @@
 
         </p>
 
-
       </div>
 
     </section>
-
-
-
-    <!-- =======================================================
-         RESULTS AT A GLANCE
-         ======================================================= -->
 
     <section class="section">
 
       <div class="container is-max-desktop">
 
-
         <h2 class="title is-3 has-text-centered">
           Results at a Glance
         </h2>
 
-
         <div class="columns is-centered">
-
-
-          <!-- RISEE -->
 
           <div class="column has-text-centered">
 
@@ -1004,9 +893,6 @@
 
           </div>
 
-
-          <!-- DoTA -->
-
           <div class="column has-text-centered">
 
             <p class="title is-2 results-number">
@@ -1023,9 +909,6 @@
             </p>
 
           </div>
-
-
-          <!-- UCF -->
 
           <div class="column has-text-centered">
 
@@ -1044,6 +927,11 @@
 
           </div>
 
+          <div class="column has-text-centered">
+            <p class="title is-2 results-number">67.49%</p>
+            <p class="heading"><a href="#drama">DRAMA</a></p>
+            <p>Entity mean IoU<br>on annotated objects</p>
+          </div>
 
         </div>
 
@@ -1051,26 +939,15 @@
 
     </section>
 
-
-
-    <!-- =======================================================
-         COMPLEMENTARY EVALUATION
-         ======================================================= -->
-
     <section class="section hero is-light">
 
       <div class="container is-max-desktop">
-
 
         <h2 class="title is-3 has-text-centered">
           Complementary Evaluation
         </h2>
 
-
         <div class="columns">
-
-
-          <!-- RISEE -->
 
           <div class="column">
 
@@ -1082,20 +959,16 @@
 
               <p>
 
-                RISEE provides subjective clip-level human
-                perceived-risk judgments but no temporal or
-                entity-level perceived-risk annotations. It tests
-                whether fine-grained prediction support can be
-                recovered from coarse subjective supervision alone.
+                RISEE provides perceived-risk ratings for whole clips.
+                CoRE learns temporal and entity support from these ratings.
+                The supplement compares predicted risk intervals with
+                expert timing using out-of-fold predictions.
 
               </p>
 
             </div>
 
           </div>
-
-
-          <!-- DoTA -->
 
           <div class="column">
 
@@ -1119,9 +992,6 @@
 
           </div>
 
-
-          <!-- UCF -->
-
           <div class="column">
 
             <div class="content">
@@ -1144,6 +1014,16 @@
 
           </div>
 
+          <div class="column">
+            <div class="content">
+              <h3 class="title is-4">DRAMA</h3>
+              <p>
+                The supplementary evaluation tests whether the object
+                selected by CoRE matches the annotated important object
+                in a driving scene.
+              </p>
+            </div>
+          </div>
 
         </div>
 
@@ -1151,25 +1031,15 @@
 
     </section>
 
-
-
-    <!-- =======================================================
-         RISEE
-         Browser composition: 2 vertical panels
-         ======================================================= -->
-
     <section class="section">
 
       <div class="container">
-
 
         <h2 class="title is-3 has-text-centered">
           Perceived-Risk Support on RISEE
         </h2>
 
-
         <div class="content has-text-justified section-copy">
-
 
           <p>
 
@@ -1183,74 +1053,42 @@
 
           </p>
 
+          <p>
+            Three experts independently reviewed 30 clips and reached a consensus
+            interval on 27. CoRE’s predictions reached <strong>0.604 mean temporal
+            IoU</strong> against those intervals, compared with 0.204 for soft
+            top-k MIL and 0.118 for Attention MIL.
+            <a href="https://arxiv.org/html/2608.25344v2#A5">Supplement E, Table 12</a>.
+          </p>
 
         </div>
 
-
-        <div class="paper-figure-block risee-wrap">
-
-          <div class="figure-stack">
-
-
-            <div class="figure-panel">
-
-              <img
-                src="static/images/high_risk.png"
-                alt="High-risk RISEE temporal support example"
-                loading="lazy"
-              >
-
-            </div>
-
-
-            <div class="figure-panel">
-
-              <img
-                src="static/images/low_risk.png"
-                alt="Low-risk RISEE temporal support example"
-                loading="lazy"
-              >
-
-            </div>
-
-
-          </div>
-
-        </div>
-
-
-        <p class="figure-caption">
-
-          <strong>Temporal support on contrasting RISEE clips.</strong>
-          CoRE increases support as the high-risk interaction develops
-          while remaining suppressed in the low-risk example.
-
-        </p>
-
+        <figure class="paper-figure-block risee-wrap">
+          <a class="figure-panel" href="static/images/risee_qual.png">
+            <img src="static/images/risee_qual.png" width="4563" height="3847" loading="lazy" decoding="async"
+              alt="Two driving clips aligned with temporal support curves. CoRE’s curve rises during a truck interaction and stays near zero on a quiet highway.">
+          </a>
+          <figcaption class="figure-caption">
+            <strong>Temporal support on RISEE.</strong> CoRE’s solid green curve
+            rises as the truck interaction develops in the top clip. It stays
+            near zero in the lower-risk clip below. The dashed blue and dotted
+            yellow curves show Attention MIL and soft top-k MIL.
+          </figcaption>
+        </figure>
 
       </div>
 
     </section>
 
-
-
-    <!-- =======================================================
-         DOTA
-         Browser composition: 3 vertical panels
-         ======================================================= -->
-
     <section class="section hero is-light">
 
       <div class="container">
-
 
         <h2 class="title is-3 has-text-centered">
           Temporal Localization on DoTA
         </h2>
 
-
         <div class="content has-text-justified section-copy">
-
 
           <p>
 
@@ -1265,14 +1103,11 @@
 
           </p>
 
-
         </div>
-
 
         <div class="paper-figure-block dota-wrap">
 
           <div class="figure-stack">
-
 
             <div class="figure-panel">
 
@@ -1284,7 +1119,6 @@
 
             </div>
 
-
             <div class="figure-panel">
 
               <img
@@ -1294,7 +1128,6 @@
               >
 
             </div>
-
 
             <div class="figure-panel">
 
@@ -1306,11 +1139,9 @@
 
             </div>
 
-
           </div>
 
         </div>
-
 
         <p class="figure-caption">
 
@@ -1320,30 +1151,19 @@
 
         </p>
 
-
       </div>
 
     </section>
-
-
-
-    <!-- =======================================================
-         UCF-CRIME
-         Browser composition: 2 x 2
-         ======================================================= -->
 
     <section class="section">
 
       <div class="container">
 
-
         <h2 class="title is-3 has-text-centered">
           Generalization to UCF-Crime
         </h2>
 
-
         <div class="content has-text-justified section-copy">
-
 
           <p>
 
@@ -1355,7 +1175,6 @@
 
           </p>
 
-
           <p>
 
             Performance on long surveillance videos with different
@@ -1365,14 +1184,11 @@
 
           </p>
 
-
         </div>
-
 
         <div class="paper-figure-block ucf-wrap">
 
           <div class="figure-grid ucf-grid">
-
 
             <div class="figure-panel">
 
@@ -1384,7 +1200,6 @@
 
             </div>
 
-
             <div class="figure-panel">
 
               <img
@@ -1394,7 +1209,6 @@
               >
 
             </div>
-
 
             <div class="figure-panel">
 
@@ -1406,7 +1220,6 @@
 
             </div>
 
-
             <div class="figure-panel">
 
               <img
@@ -1417,11 +1230,9 @@
 
             </div>
 
-
           </div>
 
         </div>
-
 
         <p class="figure-caption">
 
@@ -1431,30 +1242,19 @@
 
         </p>
 
-
       </div>
 
     </section>
-
-
-
-    <!-- =======================================================
-         ENTITY SUPPORT
-         No figure: use quantitative evidence
-         ======================================================= -->
 
     <section class="section hero is-light">
 
       <div class="container is-max-desktop">
 
-
         <h2 class="title is-3 has-text-centered">
           Entity Support on RISEE
         </h2>
 
-
         <div class="content has-text-justified section-copy">
-
 
           <p>
 
@@ -1469,9 +1269,7 @@
 
           </p>
 
-
         </div>
-
 
         <div class="entity-table-wrap">
 
@@ -1509,9 +1307,7 @@
 
             </thead>
 
-
             <tbody>
-
 
               <tr>
 
@@ -1541,7 +1337,6 @@
 
               </tr>
 
-
               <tr>
 
                 <td>
@@ -1569,7 +1364,6 @@
                 </td>
 
               </tr>
-
 
               <tr>
 
@@ -1599,7 +1393,6 @@
 
               </tr>
 
-
               <tr>
 
                 <td>
@@ -1627,7 +1420,6 @@
                 </td>
 
               </tr>
-
 
               <tr class="core-row">
 
@@ -1657,32 +1449,65 @@
 
               </tr>
 
-
             </tbody>
 
           </table>
 
         </div>
 
-
         <p class="table-note">
 
-          Higher Drop, Gain, Effect ρ, and NDCG@3 are better;
-          lower Regret is better. Evaluation uses identical retained
-          tracks across variants.
+          Higher values indicate better performance for Drop, Gain,
+          Effect ρ, and NDCG@3. Lower values are better for Regret.
+          All variants use the same candidate tracks.
 
         </p>
-
 
       </div>
 
     </section>
 
-
-
-    <!-- =======================================================
-         TAKEAWAY
-         ======================================================= -->
+    <section class="section" id="drama" aria-labelledby="drama-title">
+      <div class="container is-max-desktop">
+        <h2 class="title is-3 has-text-centered" id="drama-title">Entity Localization on DRAMA</h2>
+        <div class="content has-text-justified section-copy">
+          <p>
+            The supplement tests whether CoRE can identify the object that
+            annotators marked as important in a driving scene. We train from
+            video-level risk labels and evaluate the predicted boxes on 2,669
+            test videos. The three methods below share the same tracked objects
+            and frozen CLIP ViT-B/32 features.
+          </p>
+        </div>
+        <figure class="paper-figure-block">
+          <a class="figure-panel" href="https://arxiv.org/html/2608.25344v2/drama_qual.png">
+            <img src="https://arxiv.org/html/2608.25344v2/drama_qual.png" width="1440" height="302"
+              loading="lazy" decoding="async" alt="Three driving scenes with overlapping predicted and annotated boxes around a truck and two vans.">
+          </a>
+          <figcaption class="figure-caption">
+            <strong>Important-object localization on DRAMA.</strong>
+            Red boxes mark CoRE’s predictions and green boxes mark the annotated objects.
+          </figcaption>
+        </figure>
+        <div class="entity-table-wrap">
+          <table class="table is-hoverable is-fullwidth entity-table" aria-label="Entity localization on DRAMA with video-level supervision">
+            <thead>
+              <tr><th scope="col">Method</th><th scope="col">Mean IoU (%) ↑</th><th scope="col">Acc@0.5 (%) ↑</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Attention MIL</td><td>61.40</td><td>67.40</td></tr>
+              <tr><td>Soft top-k MIL</td><td>60.63</td><td>66.46</td></tr>
+              <tr class="core-row"><td>CoRE</td><td>67.49</td><td>74.79</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note">
+          IoU measures the overlap between predicted and annotated boxes.
+          Acc@0.5 is the percentage of predictions with IoU of at least 0.5.
+          <a href="https://arxiv.org/html/2608.25344v2#A6">Supplement F, Figure 6 and Table 13</a>.
+        </p>
+      </div>
+    </section>
 
     <section class="section">
 
@@ -1692,14 +1517,11 @@
 
           <div class="column is-four-fifths">
 
-
             <h2 class="title is-3">
               Takeaway
             </h2>
 
-
             <div class="content">
-
 
               <p class="is-size-5">
 
@@ -1712,7 +1534,6 @@
 
               </p>
 
-
               <p>
 
                 By measuring how structured candidate interventions
@@ -1724,7 +1545,6 @@
 
               </p>
 
-
             </div>
 
           </div>
@@ -1735,26 +1555,17 @@
 
     </section>
 
-
-
-    <!-- =======================================================
-         BIBTEX
-         ======================================================= -->
-
     <section
       class="section hero is-light"
       id="BibTeX">
 
       <div class="container is-max-desktop content">
 
-
         <div class="bibtex-header">
-
 
           <h2 class="title">
             BibTeX
           </h2>
-
 
           <button
             class="copy-bibtex-btn"
@@ -1769,33 +1580,23 @@
 
           </button>
 
-
         </div>
 
-
         <pre id="bibtex-code"><code>@misc{hamid2026coreweaklysupervisedcoarsetofine,
-      title={CoRE: Weakly Supervised Coarse-to-Fine Risk Evidence Learning in Driving Videos}, 
+      title={CoRE: Weakly Supervised Coarse-to-Fine Risk Evidence Learning in Driving Videos},
       author={Kaiser Hamid and Can Cui and Nade Liang},
       year={2026},
       eprint={2608.25344},
       archivePrefix={arXiv},
       primaryClass={cs.CV},
-      url={https://arxiv.org/abs/2608.25344}, 
+      url={https://arxiv.org/abs/2608.25344},
 }</code></pre>
-
 
       </div>
 
     </section>
 
-
   </main>
-
-
-
-  <!-- =========================================================
-       FOOTER
-       ========================================================= -->
 
   <footer class="footer">
 
@@ -1845,13 +1646,16 @@
 
   </footer>
 
-
-
-  <!-- =========================================================
-       LOCAL JS
-       ========================================================= -->
-
   <script>
+
+    const videoExamples = document.querySelectorAll("#videos video")
+    videoExamples.forEach(video => {
+      video.addEventListener("play", () => {
+        videoExamples.forEach(other => {
+          if (other !== video && !other.paused) other.pause()
+        })
+      })
+    })
 
     function scrollToTop() {
 
@@ -1861,7 +1665,6 @@
       });
 
     }
-
 
     function copyBibTeX() {
 
@@ -1902,7 +1705,6 @@
     }
 
   </script>
-
 
 </body>
 
